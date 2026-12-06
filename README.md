@@ -2,6 +2,8 @@
 
 [Ver versión en español](README.es.md)
 
+[![Offline Python checks on main](https://github.com/angel-wm/pricepulse-retail-intelligence/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/angel-wm/pricepulse-retail-intelligence/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush) [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](#local-quick-start-windows-powershell) [![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+
 PricePulse is a **documentation-first Data Engineering portfolio project** to acquire official Croatian grocery price-list files responsibly with Scrapy, validate product identities, store durable historical observations in PostgreSQL, and analyze comparable offers in Tableau.
 
 **Current status (2026-11-25): the public portfolio is complete.** Phases 0–2, 4 and 5 are closed. Phase 3 remains open for the automatic collection check and owner review. See [Current state](CURRENT_STATE.md).
