@@ -1,12 +1,12 @@
 # Current state
 
-**Phase 5 — CLOSED on 2026-11-25.** Phases 0–2 and 4 are closed. Phase 3 remains open for the automatic collection check and owner review.
+**Status: Complete and published.** Phase 5 closed on 2026-11-25. Phase 3 closed in Jira on 2026-12-05. All six phases are closed.
 
 PULSE-12 implements bounded SPAR 8702 and Kaufland 5630 Scrapy acquisition, source-specific parsing and synthetic tests. One file per retailer for 2026-11-17 was retrieved and parsed in bounded local smoke tests. See [Validation](VALIDATION.md) and [Acquisition](ACQUISITION.md). These checks do not establish production reliability.
 
 PULSE-13 adds bounded retry and timeout policies, classified failure logging, incomplete-response rejection and request-policy tests. A bounded SPAR smoke test recorded request counts and statuses; see [Validation](VALIDATION.md). PULSE-14 contract and schema cases have passed local synthetic tests.
 
-PULSE-44 added checks-only GitHub Actions; PULSE-19 expanded CI and operational recovery and is now in review. The reviewed code baseline passed 62 local tests and hosted CI; see [Validation](VALIDATION.md).
+PULSE-44 added checks-only GitHub Actions; PULSE-19 expanded CI and operational recovery. The reviewed code baseline passed 62 local tests and hosted CI; see [Validation](VALIDATION.md).
 
 Phase 2 delivered the PostgreSQL schema, local-file ingestion and explicit comparison review. A private review loaded and replayed one historical file per source and reconciled row counts. Four sample pairs were approved from the 6,418 eligible pairs for 17 November, and the SQL view reconciled the verified prices. See [PostgreSQL](POSTGRESQL.md) and [Validation](VALIDATION.md).
 
@@ -22,6 +22,8 @@ On 24 November, the installed Windows task captured all three source files and
 finished with code 0 and no quality alerts. [Validation](VALIDATION.md#installed-windows-collection-with-three-retailers--2026-11-24)
 records the evidence and the limit on determining the original trigger.
 
-**Next gate:** owner review of Phase 3, after successful regular three-store collection and a multi-run baseline. Windows interruption handling has been observed in a controlled test. The corrected manual batch succeeded. A regular automatic three-store capture with the correction remains pending.
+## Phase 3 closeout
 
-[PULSE-18](https://angel231995.atlassian.net/browse/PULSE-18) is Done for scheduling and interruption handling. [PULSE-19](https://angel231995.atlassian.net/browse/PULSE-19), [PULSE-20](https://angel231995.atlassian.net/browse/PULSE-20) and the [Phase 3 epic](https://angel231995.atlassian.net/browse/PULSE-4) remain In Review.
+On 2026-12-08, the owner confirmed that the scheduled collection ran automatically after the PC was turned on, once the configured due time had passed. This confirms automatic execution on a later eligible tick. The confirmation establishes one observed case. See [closeout evidence](VALIDATION.md#phase-3-closeout-and-owner-confirmation) for the evidence limits.
+
+The [Phase 3 epic](https://angel231995.atlassian.net/browse/PULSE-4) and [PULSE-18](https://angel231995.atlassian.net/browse/PULSE-18), [PULSE-19](https://angel231995.atlassian.net/browse/PULSE-19) and [PULSE-20](https://angel231995.atlassian.net/browse/PULSE-20) are Done. A measured multi-day baseline remains a limitation of the published evidence.

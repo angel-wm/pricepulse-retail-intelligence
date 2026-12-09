@@ -710,3 +710,9 @@ The owner approved closure of the validation and portfolio release phase on
 | Public portfolio | The three-store workbook opened with its embedded extracts, and the dashboard fit the tested presentation viewport. The workbook and screenshots are publicly downloadable from GitHub. See [Tableau presentation evidence](#tableau-portfolio-presentation--2026-11-25) and [PULSE-26](https://angel231995.atlassian.net/browse/PULSE-26). |
 
 Regular automatic collection and its owner review remain under Phase 3.
+
+## Phase 3 closeout and owner confirmation
+
+The [Phase 3 epic](https://angel231995.atlassian.net/browse/PULSE-4) moved to Done on 2026-12-05. On 2026-12-08 the owner confirmed that the local collection task ran automatically after the PC was turned on past the configured due time. The earlier references to a pending automatic run describe their dated checkpoints.
+
+The owner confirmation covers the later automatic execution. The exact run date, time, per-source counts and Windows event records were not supplied with the confirmation. The retained November batch journals and manual recovery results stand as recorded. A measured multi-day baseline remains outside the published evidence.

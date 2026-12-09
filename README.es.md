@@ -6,7 +6,7 @@
 
 PricePulse es un **proyecto de portafolio de ingeniería de datos**. Recopila listas oficiales de precios de supermercados croatas con Scrapy, valida identificadores de producto, guarda observaciones históricas en PostgreSQL y analiza ofertas comparables en Tableau.
 
-**Estado al 25 de noviembre de 2026.** El portafolio público está completo. Las fases 0–2, 4 y 5 están cerradas. La fase 3 sigue abierta para verificar la captura automática y obtener la revisión del responsable del proyecto. Consulta el [estado actual](docs/es/CURRENT_STATE.md).
+**Estado: completado y publicado.** Las seis fases están cerradas. El propietario confirmó que la captura local se ejecutó automáticamente al encender el equipo después de la hora prevista. Consulta el [estado actual](docs/es/CURRENT_STATE.md).
 
 ## Explora el panel de Tableau
 
@@ -63,7 +63,7 @@ Para reproducir el flujo con archivos reales, consulta [adquisición](docs/es/AC
 - **Fase 0 · Viabilidad, cerrada el 19 de noviembre.** Acceso acotado a las fuentes, historial de dos fechas y revisión de descripciones de productos.
 - **Fase 1 · Adquisición con Scrapy, cerrada el 22 de noviembre.** Descubrimiento y descarga controlada de listas, con contratos de análisis y tratamiento de errores.
 - **Fase 2 · Ingeniería de datos, cerrada el 23 de noviembre.** Procedencia y hash de cada archivo, análisis específico por fuente y observaciones históricas versionadas en PostgreSQL.
-- **Fase 3 · Fiabilidad, pendiente de revisión.** Registro de ejecuciones, recuperación, programación local y señales provisionales de calidad.
+- **Fase 3 · Fiabilidad, cerrada el 5 de diciembre de 2026.** Registro de ejecuciones, recuperación, programación local y señales provisionales de calidad.
 - **Fase 4 · Analítica con Tableau, cerrada el 23 de noviembre.** Comparaciones de precios, cobertura e historial de precios por tienda.
 - **Fase 5 · Validación y publicación, cerrada el 25 de noviembre.** Flujo validado, configuración local reproducible y portafolio de Tableau publicado.
 

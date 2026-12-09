@@ -1,6 +1,6 @@
 # Local reliability work
 
-Phase 3 is implemented and awaits owner review. The current tools record individual bounded crawls, support explicit ingestion recovery and calculate basic file-quality signals. A local collection-only recurring job is configured for the interactive user.
+Phase 3 is closed. The [closeout evidence](VALIDATION.md#phase-3-closeout-and-owner-confirmation) records the owner's confirmation that collection ran automatically after the PC was turned on past the due time. The current tools record individual bounded crawls, support explicit ingestion recovery and calculate basic file-quality signals. A local collection-only recurring job is configured for the interactive user.
 
 ## Run evidence
 

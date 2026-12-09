@@ -29,10 +29,14 @@ Esta página resume en español los resultados registrados. Los enlaces llevan a
 
 ## Recuperación y validación pendiente
 
-La corrección del 27 de noviembre aplica la política de archivo no disponible solo al HTTP 403 de robots.txt en el CDN oficial durante una captura de Konzum. El CSV respondió HTTP 200. El lote manual terminó en 35,38 segundos con 32.405 precios de SPAR, 23.823 de Kaufland y 26.641 de Konzum. Se comprobaron los tres SHA-256 y pasaron 76 pruebas con PostgreSQL desechable. Queda pendiente verificar la captura automática regular con la corrección. [Evidencia de la corrección](../../VALIDATION.md#konzum-cdn-capture-recovery--2026-11-27)
+La corrección del 27 de noviembre aplica la política de archivo no disponible solo al HTTP 403 de robots.txt en el CDN oficial durante una captura de Konzum. El CSV respondió HTTP 200. El lote manual terminó en 35,38 segundos con 32.405 precios de SPAR, 23.823 de Kaufland y 26.641 de Konzum. Se comprobaron los tres SHA-256 y pasaron 76 pruebas con PostgreSQL desechable. [Evidencia de la corrección](../../VALIDATION.md#konzum-cdn-capture-recovery--2026-11-27)
 
 La revisión posterior confirmó que el CDN era la única ruta enlazada para la tienda 1280 en las listas del 25 al 27 de noviembre. Se reprodujeron las tres capturas del 24 de noviembre en PostgreSQL desechable. Al repetir la carga, se conservaron las tres versiones, las 82.888 filas de origen y las 82.880 observaciones de precio sin duplicados. La cola produjo 6.439 pares SPAR–Kaufland, 6.890 SPAR–Konzum y 7.485 Kaufland–Konzum. Todos quedaron pendientes de revisión en la base temporal. [Detalle de la reproducción](../../VALIDATION.md#archived-three-store-replay)
 
 En cuatro lotes registrados del 24 al 27 de noviembre hubo un éxito completo y tres lotes incompletos. Los éxitos por fuente fueron SPAR 3/4, Kaufland 4/4 y Konzum 2/4. Se comprobaron las huellas SHA-256 de los nueve archivos exitosos. Se verificó con una tarea temporal de Windows que una detención conserva el marcador y que archivar ese marcador permite reintentar con datos sintéticos. La suite local pasó 70 pruebas con PostgreSQL desechable.
 
-Antes de la corrección, el colector se detenía al recibir HTTP 403 de robots.txt en el CDN de Konzum. Queda pendiente observar una captura automática completa y medir una línea base estable de tres tiendas. El cierre requiere revisión del responsable. [Revisión operativa en inglés](../../VALIDATION.md#phase-3-operational-review--2026-11-27) Consulta [estado actual](CURRENT_STATE.md) y [fiabilidad](RELIABILITY.md).
+Antes de la corrección, el colector se detenía al recibir HTTP 403 de robots.txt en el CDN de Konzum. [Revisión operativa en inglés](../../VALIDATION.md#phase-3-operational-review--2026-11-27)
+
+## Cierre de la fase 3
+
+La fase 3 se cerró en Jira el 5 de diciembre. El 8 de diciembre, el propietario confirmó que la captura local se ejecutó automáticamente al encender el equipo después de la hora prevista. La confirmación cubre ese caso. El registro publicado conserva como límite la falta de una línea base medida de varios días. [Registro original](../../VALIDATION.md#phase-3-closeout-and-owner-confirmation) · [Estado actual](CURRENT_STATE.md)
