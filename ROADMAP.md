@@ -57,8 +57,10 @@ Phase 1 checks-only CI was implemented for PULSE-44 and passed a hosted run reco
 
 Review remaining candidates in private batches as needed for analytics. Use the barcode, pack size and variant, supported by product references where available. Ambiguous pairs remain pending. This expands the verified cohort after Phase 2 closeout.
 
-## Planned local reproducibility improvement
+<a id="planned-local-reproducibility-improvement"></a>
 
-The owner requested the Docker Compose PostgreSQL setup during Phase 5 while Phase 3 was under review. [PULSE-45](https://angel231995.atlassian.net/browse/PULSE-45) covers a persistent development database, an isolated disposable test database and the [local setup guide](POSTGRESQL.md#local-postgresql-with-docker-compose).
+## Local PostgreSQL reproducibility
 
-Keep the existing local collection-only scheduler and Scrapy execution unchanged for this improvement. Consider an application image separately if a concrete portability need arises.
+[PULSE-45](https://angel231995.atlassian.net/browse/PULSE-45) added a [local Docker Compose setup](POSTGRESQL.md#local-postgresql-with-docker-compose) for PostgreSQL. [Phase 5 validation](VALIDATION.md#phase-5-docker-compose-validation--2026-11-23) confirmed that development data persisted after recreation and the disposable test database reset.
+
+The scheduled task still collects files only. Scrapy runs locally. A separate application image remains an option if a portability need arises.
