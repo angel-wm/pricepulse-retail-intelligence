@@ -20,6 +20,12 @@ Cada fase pasa por planificación, autorización explícita, implementación, va
 - [PULSE-26](https://angel231995.atlassian.net/browse/PULSE-26) cubre el libro empaquetado, las capturas de presentación y la descarga.
 - [PULSE-46](https://angel231995.atlassian.net/browse/PULSE-46) registra la incorporación de Konzum 1280. El 24 de noviembre se confirmó que Lidl quedaba fuera de la entrega y se eligió un único portafolio con datos reales.
 
+## Reproducibilidad local con PostgreSQL
+
+[PULSE-45](https://angel231995.atlassian.net/browse/PULSE-45) incorporó la [configuración local de PostgreSQL con Docker Compose](POSTGRESQL.md#postgresql-local-con-docker-compose). La [validación de la fase 5](../../VALIDATION.md#phase-5-docker-compose-validation--2026-11-23) confirmó que, al recrear los servicios, se conservaron los datos de desarrollo y se reinició la base de pruebas sin los datos anteriores.
+
+La tarea programada solo captura archivos. Consulta [Fiabilidad](RELIABILITY.md) para el procedimiento de recuperación.
+
 ## Trabajo pendiente
 
-La tarea local programada solo hace capturas. [PULSE-45](https://angel231995.atlassian.net/browse/PULSE-45) cubre PostgreSQL con Docker Compose para desarrollo persistente y pruebas desechables. La revisión privada de más pares puede ampliar la cobertura verificada conservando los casos ambiguos como pendientes. Consulta [fiabilidad](RELIABILITY.md) para el procedimiento de recuperación.
+La revisión privada de más pares puede ampliar la cobertura verificada. Los casos ambiguos siguen pendientes.
