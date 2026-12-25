@@ -1,12 +1,12 @@
 # PricePulse project specification
 
-**Status (2026-11-23):** Phases 0, 1 and 2 are formally closed. Phase 3 awaits owner review. Kaufland + SPAR Croatia passed bounded source feasibility, including a 102-pair descriptor-consistency gate; this is not manufacturer certification.
+**Design baseline.** The 2026-11-23 checkpoint recorded Phases 0–2 as closed and Phase 3 awaiting owner review. All six phases are closed. See [Current state](CURRENT_STATE.md) for the published scope and [Validation](VALIDATION.md) for the evidence.
 
 ## Problem and value
 
 Retailers change published product prices over time and may vary prices by selling location. A reproducible Data Engineering pipeline should turn **source-attributed, machine-readable price-list observations** into trustworthy longitudinal analytics and defensible like-for-like comparisons.
 
-PricePulse focuses on grocery and household goods sold in **Croatia**, using official **Kaufland Croatia and SPAR Croatia** price lists now technically qualified for planned local development. Lidl is excluded from the first release by scope choice, not because of a demonstrated technical blocker.
+PricePulse tracks grocery and household prices in Croatia. The initial feasibility review covered Kaufland and SPAR and found 102 product pairs with consistent descriptors. This check does not establish manufacturer certification. The [implemented workflow](ARCHITECTURE.md) also covers Konzum, with one Zagreb store per retailer. The first release excluded Lidl by scope choice.
 
 ## Initial business questions
 
