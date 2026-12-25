@@ -4,7 +4,7 @@
 
 [![Offline Python checks on main](https://github.com/angel-wm/pricepulse-retail-intelligence/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/angel-wm/pricepulse-retail-intelligence/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush) [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](#local-quick-start-windows-powershell) [![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-PricePulse is a **documentation-first Data Engineering portfolio project** to acquire official Croatian grocery price-list files responsibly with Scrapy, validate product identities, store durable historical observations in PostgreSQL, and analyze comparable offers in Tableau.
+PricePulse uses Scrapy to collect official Croatian grocery price-list files at bounded request rates. It validates product identities, stores price history in PostgreSQL and compares offers in Tableau.
 
 **Status: Complete and published.** All six phases are closed. The owner confirmed that the local scheduled collection ran automatically when Windows became available after the due time. See [Current state](CURRENT_STATE.md).
 
@@ -26,7 +26,9 @@ Search by product name or barcode across **13,700 matches** from the 23 November
 
 ![Same-store price change bar chart showing increased, decreased, and unchanged product counts for each retailer](portfolio/tableau/price-changes-by-store.png)
 
-## What PricePulse aims to answer
+<a id="what-pricepulse-aims-to-answer"></a>
+
+## Business questions
 
 - How do published prices for the same grocery product change over time?
 - What is the price difference for the same verified GTIN/EAN across comparable stores and dates?
@@ -62,7 +64,9 @@ The initial test run skips PostgreSQL integration cases unless `PRICEPULSE_TEST_
 
 For local runs with genuine data, follow the [acquisition](ACQUISITION.md), [ingestion](POSTGRESQL.md) and [Tableau export](TABLEAU.md#private-analytical-export) guides.
 
-## Planned workflow
+<a id="planned-workflow"></a>
+
+## Implemented workflow
 
 1. **Phase 0 — Feasibility:** bounded source access, two-date per-store price history, price-field parsing, and at least 100 descriptor-consistent product pairs — **formally closed on 2026-11-19**.
 2. **Phase 1 — Scrapy (closed 2026-11-22):** two source-specific spiders discover SPAR's dated JSON manifests and Kaufland's asset index, then fetch permitted store price lists with bounded request rates and explicit parsing/error contracts.
@@ -71,20 +75,18 @@ For local runs with genuine data, follow the [acquisition](ACQUISITION.md), [ing
 5. **Phase 4 — Tableau (closed):** compare cross-store prices and explore catalog coverage and same-store price history. See [Tableau analytics](TABLEAU.md).
 6. **Phase 5 — Validation and release (closed 2026-11-25):** validated the workflow, checked the reproducible setup and published the Tableau portfolio.
 
-These phases mix completed work and planned deliverables; [Current state](CURRENT_STATE.md) and [Validation](VALIDATION.md) describe the implemented scope and its evidence.
+For operational limits and supporting evidence, see [Current state](CURRENT_STATE.md) and [Validation](VALIDATION.md).
 
 ## Technology
 
-| Responsibility | Planned choice |
+| Responsibility | Technology used |
 | --- | --- |
 | Acquisition | Python 3.12, Scrapy, uv |
-| File parsing and validation | Python standard library initially; explicit data contracts |
+| File parsing and validation | Python standard library; explicit data contracts |
 | Database and transformations | PostgreSQL, SQL, Python |
-| Testing and automation | pytest; GitHub Actions where feasible |
+| Testing and automation | pytest; GitHub Actions |
 | BI | Tableau Desktop and Tableau Desktop Public Edition |
 | Version control | Git and GitHub |
-
-Scrapy remains the primary acquisition framework. No additional scraping framework, paid service, or infrastructure is planned.
 
 ## Project references
 
